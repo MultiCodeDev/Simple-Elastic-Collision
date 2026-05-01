@@ -73,15 +73,15 @@ I encourage you to try all the values and experiment (you can change modes and m
 
 The balls move along the x-axis following the formula:
 
->$$x_f = x_i + v_x (Δt)$$
+$$x_f = x_i + v_x (Δt)$$
 
 with `Δt` being fixed around 0.01667s at 60 FPS.
 
 When the balls collide, their momentums change using the formulas:
 
-> 1. $$m_1v_{1ix} + m_2v_{2ix} = m_1v_{1fx} + m_2v_{2fx}$$
+ $$m_1v_{1ix} + m_2v_{2ix} = m_1v_{1fx} + m_2v_{2fx}$$
 
-> 2. $$\frac{1}{2}m_1v_{1ix}^2 + \frac{1}{2}m_2v_{2ix}^2 = \frac{1}{2}m_1v_{1fx}^2 + \frac{1}{2}m_2v_{2fx}^2 + \Delta W
+ $$\frac{1}{2}m_1v_{1ix}^2 + \frac{1}{2}m_2v_{2ix}^2 = \frac{1}{2}m_1v_{1fx}^2 + \frac{1}{2}m_2v_{2fx}^2 + \Delta W$$
 
 where the first equation represents the conservation of momentum and the second equation represents the change in kinetic energy.
 
